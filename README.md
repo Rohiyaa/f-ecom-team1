@@ -22,7 +22,7 @@ This project is focused on developing a web platform with **Signup**, **Login**,
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/RohitSingh-04/f-ecom-team1.git
+   git clone https://github.com/Rohiyaa/f-ecom-team1.git
    
 2. **flask db init is used to initialize the migration**:
    ```bash
